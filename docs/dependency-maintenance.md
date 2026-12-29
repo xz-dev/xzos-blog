@@ -12,6 +12,10 @@ across major versions merely to satisfy a suggested audit remediation.
   minimum version.
 - `@cloudflare/vite-plugin` 2.2.3 pins `miniflare` directly and no longer
   installs `wrangler`. Keep the plugin's runtime dependencies together.
+- `svgo > css-select, css-what`: SVGO 4.1.0 requires css-select 6 and
+  css-what 7, which exclude the patched domutils 4.1 and css-what 8.1.
+  Keep both selector packages on the same parser major. When changing this
+  override, check that SVGO still inlines CSS on matching SVG elements only.
 - `satori > fflate`: Satori 0.67.2 pins fflate 0.7.5. Keep the scoped
   override on the 0.8 line (currently locked to 0.8.4) until the clean
   install and audit checks below pass without it.
