@@ -1,5 +1,5 @@
 ---
-source_hash: "4a420506"
+source_hash: "95e68505"
 source_lang: "zh"
 target_lang: "zh-CN"
 lang: "zh-CN"
@@ -14,6 +14,8 @@ tags: ["AI", "Gentoo", "Linux", "BusyBox", "dracut", "软件架构"]
 
 > 架构就是权衡
 > --《软件架构基础》
+
+> 如果你对 Gentoo 和 Linux 不感兴趣，可直接跳转到 [尾声](#尾声)
 
 ## 背景
 

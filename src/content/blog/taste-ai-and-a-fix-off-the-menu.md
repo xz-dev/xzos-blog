@@ -11,6 +11,8 @@ lang: "zh-CN"
 > 架构就是权衡
 > --《软件架构基础》
 
+> 如果你对 Gentoo 和 Linux 不感兴趣，可直接跳转到 [尾声](#尾声)
+
 ## 背景
 
 我的 Gentoo 电脑更新 `7.3.6-cachyos-r2` 后，显示报错 `Failed to initialize the libzfs library` 并无法启动。`r1` 可以启动。

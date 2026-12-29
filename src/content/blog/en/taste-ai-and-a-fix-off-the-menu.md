@@ -1,5 +1,5 @@
 ---
-source_hash: "4a420506"
+source_hash: "95e68505"
 source_lang: "zh"
 target_lang: "en"
 lang: "en"
@@ -13,6 +13,8 @@ tags: ["AI", "Gentoo", "Linux", "BusyBox", "dracut", "软件架构"]
 
 > Architecture is all about trade-offs.
 > — *Fundamentals of Software Architecture*
+
+> If Gentoo and Linux aren’t your thing, skip ahead to the [epilogue](#epilogue).
 
 ## Background
 
