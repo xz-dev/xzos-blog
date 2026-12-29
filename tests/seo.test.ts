@@ -209,8 +209,13 @@ test('the sitemap leaves out copies, whose canonical is the root original', () =
 	for (const path of ['/blog/new-start/', '/en/blog/new-start/', '/en/blog/hello-world/', '/zh-CN/blog/azure-custom-vision-mi/', '/en/about/']) {
 		assert.equal(copies.has(path), false, path);
 	}
-	// 61 zh-CN copies of Chinese originals, 4 en copies of English originals, the zh-CN about page.
-	assert.equal(copies.size, 66);
+	const expected = new Set(['/zh-CN/about/']);
+	for (const slug of rootSlugs) {
+		if (slug === 'our-dreams-are-bound') continue; // Neither locale is a copy.
+		const lang = postHead(slug).source === 'en' ? 'en' : 'zh-CN';
+		expected.add(`/${lang}/blog/${slug}/`);
+	}
+	assert.deepEqual(copies, expected);
 	// Read lazily, after the translate step has written its files.
 	assert.match(read('../astro.config.mjs'), /\(copyPaths \?\?= getCopyPaths\(/);
 });
